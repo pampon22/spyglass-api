@@ -3,7 +3,7 @@ package com.skillstorm.spyglass.controllers;
 import java.util.List;
 import java.util.Optional;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -40,13 +40,13 @@ public class GoalController {
 	}
 	
 	@ResponseStatus(code = HttpStatus.OK)
-	@GetMapping
+	@GetMapping({"", "/"})
 	public List<Goal> findAll() {
 		return service.findAll();
 	}
 	
 	
-	@PostMapping
+	@PostMapping({"", "/"})
 	public ResponseEntity<Goal> save(@Valid @RequestBody Goal goal) {
 		return ResponseEntity.ok(service.save(goal));
 	}
