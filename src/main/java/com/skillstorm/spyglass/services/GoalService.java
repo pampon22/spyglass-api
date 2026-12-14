@@ -31,10 +31,6 @@ public class GoalService {
 		return repository.save(goal);
 	}
 	
-//	@Transactional
-//	public Goal update(@Valid Goal goal) {
-//		return repository.save(goal);
-//	}
 
 	@Transactional
 	public Optional<Goal> update(@Valid Goal goal) {
